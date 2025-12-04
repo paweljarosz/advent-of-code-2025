@@ -5,8 +5,8 @@ fonts {
 }
 nodes {
   position {
-    x: 154.0
-    y: 553.0
+    x: 150.0
+    y: 550.0
   }
   size {
     x: 50.0
@@ -32,6 +32,37 @@ nodes {
   font: "always_on_top"
   id: "text"
   parent: "day_1"
+  inherit_alpha: true
+}
+nodes {
+  position {
+    x: 250.0
+    y: 550.0
+  }
+  size {
+    x: 50.0
+    y: 50.0
+  }
+  type: TYPE_BOX
+  id: "day_2"
+  inherit_alpha: true
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  size {
+    x: 50.0
+    y: 50.0
+  }
+  color {
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  }
+  type: TYPE_TEXT
+  text: "2"
+  font: "always_on_top"
+  id: "text1"
+  parent: "day_2"
   inherit_alpha: true
 }
 material: "/builtins/materials/gui.material"
